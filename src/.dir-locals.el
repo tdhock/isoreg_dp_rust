@@ -1,1 +1,1 @@
-((nil . ((compile-command . "cd .. && cargo run 1 2 4 3"))))
+((nil . ((compile-command . "cd .. && cargo test"))))
