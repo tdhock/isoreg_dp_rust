@@ -6,7 +6,7 @@ pub fn isoreg_dp(data_vec: &[f64], cluster_size_vec: &mut [i32], cluster_mean_ve
     if !total.is_finite() {
       panic!("input data must be finite");
     }
-    let mut mean = data_vec[i];
+    let mut mean = total;
     while n_clusters > 0 && mean <= cluster_mean_vec[n_clusters-1] {
       let csize = cluster_size_vec[n_clusters-1];
       samples += csize;
