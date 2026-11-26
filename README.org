@@ -1,10 +1,15 @@
 Dynamic programming for isotonic regression in Rust
 
-This repo contains a Rust port of the C++ code in [[https://github.com/tdhock/directlabels/tree/master/src][directlabels/src]].
-
 ** Usage
 
 #+begin_src bash
   cargo run 1 2 4 3
   cargo test
 #+end_src
+
+** Related work
+
+This repo contains a Rust port of the C++ code in [[https://github.com/tdhock/directlabels/tree/master/src][directlabels/src]].
+
+The algorithm is described in the [[https://github.com/tdhock/sparse-label-positions#13-aug-2026][sparse-label-positions]] repo.
+
