@@ -1,0 +1,3 @@
+Dynamic programming for isotonic regression in Rust
+
+This repo contains a Rust port of the C++ code in [[https://github.com/tdhock/directlabels/tree/master/src][directlabels/src]].
