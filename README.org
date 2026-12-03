@@ -17,3 +17,8 @@ A python interface to this Rust function is in [[https://github.com/tdhock/isore
 
 The algorithm is described in the [[https://github.com/tdhock/sparse-label-positions#13-aug-2026][sparse-label-positions]] repo.
 
+Is there a Rust plotting library which could implement aligned labels?
+We need to be able to compute the size of text before drawing it.
+- [[https://docs.rs/plotters/latest/plotters/][plotters]]
+- [[https://plotly.github.io/plotly.rs/content/getting_started.html][plotly]]
+- [[https://github.com/sipemu/ggplot-rs][ggplot]]
