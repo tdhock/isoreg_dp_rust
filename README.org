@@ -11,5 +11,9 @@ Dynamic programming for isotonic regression in Rust
 
 This repo contains a Rust port of the C++ code in [[https://github.com/tdhock/directlabels/tree/master/src][directlabels/src]].
 
+Another Rust function for isotonic regression (probably a different algorithm) is in [[https://github.com/rust-ml/linfa/blob/9a8f637223a907745a38d1956a09f7c3674ef068/algorithms/linfa-linear/src/isotonic.rs#L125][linfa-linear]].
+
+A python interface to this Rust function is in [[https://github.com/tdhock/isoreg_dp_pyo3][isoreg_dp_pyo3]].
+
 The algorithm is described in the [[https://github.com/tdhock/sparse-label-positions#13-aug-2026][sparse-label-positions]] repo.
 
